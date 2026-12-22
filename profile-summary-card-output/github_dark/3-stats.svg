@@ -17,9 +17,9 @@
   <text class="value" x="208" y="108">17</text>
   <circle cx="32" cy="143" r="5" fill="#bc8cff"/>
   <text class="label" x="46" y="148">Public Repos</text>
-  <text class="value" x="24" y="180">24</text>
+  <text class="value" x="24" y="180">25</text>
   <circle cx="216" cy="143" r="5" fill="#3fb950"/>
   <text class="label" x="230" y="148">Contributions</text>
-  <text class="value" x="208" y="180">667</text>
-  <text class="small" x="24" y="210">Last updated: 2026-12-21</text>
+  <text class="value" x="208" y="180">652</text>
+  <text class="small" x="24" y="210">Last updated: 2026-12-22</text>
 </svg>
