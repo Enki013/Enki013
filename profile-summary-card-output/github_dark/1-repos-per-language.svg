@@ -18,11 +18,11 @@
   <rect x="24" y="111" width="330" height="8" rx="4" fill="#21262d"/>
   <rect x="24" y="111" width="62" height="8" rx="4" fill="#00ADD8"/>
   <text class="label" x="24" y="134">Python</text>
-  <text class="small" x="360" y="134" text-anchor="end">10.6%</text>
+  <text class="small" x="360" y="134" text-anchor="end">10.5%</text>
   <rect x="24" y="146" width="330" height="8" rx="4" fill="#21262d"/>
   <rect x="24" y="146" width="34" height="8" rx="4" fill="#3572A5"/>
   <text class="label" x="24" y="169">TypeScript</text>
-  <text class="small" x="360" y="169" text-anchor="end">4.4%</text>
+  <text class="small" x="360" y="169" text-anchor="end">4.3%</text>
   <rect x="24" y="181" width="330" height="8" rx="4" fill="#21262d"/>
   <rect x="24" y="181" width="14" height="8" rx="4" fill="#3178c6"/>
   <text class="label" x="24" y="204">Swift</text>
